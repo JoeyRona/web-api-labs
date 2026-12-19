@@ -7,6 +7,7 @@ import ProfilePage from "./pages/profilePage";
 import Grid from '@mui/material/Grid';
 import Container from '@mui/material/Container';
 import './App.css';
+import Typography from '@mui/material/Typography';
 
 const App = () => {
   return (

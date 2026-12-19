@@ -1,4 +1,6 @@
 import { Container, Typography, TextField, Button, Stack } from "@mui/material";
+import { useState, useEffect } from 'react';
+
 
 const SignUpPage = () => {
 
